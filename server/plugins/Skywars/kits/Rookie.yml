@@ -1,0 +1,55 @@
+inventory:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:wooden_sword
+  count: 1
+  schema_version: 1
+armor:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:leather_boots
+  count: 1
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:leather_leggings
+  count: 1
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:leather_chestplate
+  count: 1
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:leather_helmet
+  count: 1
+  schema_version: 1
+requirePermission: false
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:leather_helmet
+  count: 1
+  schema_version: 1
+lockedIcon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:barrier
+  count: 1
+  schema_version: 1
+position: 1
+page: 2
+name: Nybegynner
+enabled: true
+lores:
+  unlocked:
+  - '&7Start med full lærrustning'
+  - '&7og et tresverd'
+  locked: '&cDette kitet er låst.'
+gameSettings:
+  noRegen: false
+  noPvp: false
+  soupPvp: false
+  noFallDamage: false
+filename: Rookie

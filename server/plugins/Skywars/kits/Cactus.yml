@@ -1,0 +1,59 @@
+inventory:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:cactus
+  count: 16
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:sand
+  count: 8
+  schema_version: 1
+armor:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:leather_chestplate
+  count: 1
+  components:
+    minecraft:enchantments: '{"minecraft:thorns":5}'
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+requirePermission: true
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:cactus
+  count: 1
+  schema_version: 1
+lockedIcon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:barrier
+  count: 1
+  schema_version: 1
+position: 5
+page: 2
+name: Kaktus
+enabled: true
+lores:
+  unlocked:
+  - '&7Sett ut kaktusfeller og bruk'
+  - '&7rustning med torner som skader angripere'
+  locked: '&cDette kitet er låst.'
+gameSettings:
+  noRegen: false
+  noPvp: false
+  soupPvp: false
+  noFallDamage: false
+filename: Cactus

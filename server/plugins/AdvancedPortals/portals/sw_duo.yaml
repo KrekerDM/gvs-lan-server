@@ -1,0 +1,18 @@
+args:
+  name:
+  - sw_duo
+  triggerblock:
+  - LIGHT
+  command:
+  - queue leave
+  - sw join sw_duo
+maxLoc:
+  posX: 21
+  posY: 94
+  posZ: 1
+  worldName: lobby
+minLoc:
+  posX: 19
+  posY: 92
+  posZ: -1
+  worldName: lobby

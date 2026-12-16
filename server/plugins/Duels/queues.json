@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Sverd",
+    "kit": "Sverd",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "Øks",
+    "kit": "Axe",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "Bue",
+    "kit": "Bue",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "Pot",
+    "kit": "Pot",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "Stridsklubbe",
+    "kit": "Stridsklubbe",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "Spyd",
+    "kit": "Spyd",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "Sumo",
+    "kit": "Sumo",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "UHC",
+    "kit": "UHC",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "Sverd 1.8",
+    "kit": "Sverd18",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "Bue 1.8",
+    "kit": "Bue18",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "Pot 1.8",
+    "kit": "Pot18",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "Sumo 1.8",
+    "kit": "Sumo18",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  },
+  {
+    "name": "UHC 1.8",
+    "kit": "UHC18",
+    "bet": 0,
+    "teamSize": 1,
+    "rated": true,
+    "maxDifference": 10000
+  }
+]

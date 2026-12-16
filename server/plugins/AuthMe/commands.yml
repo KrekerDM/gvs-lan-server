@@ -1,0 +1,11 @@
+onJoin: {}
+onLogin:
+  lobby:
+    command: 'minecraft:execute in minecraft:overworld run minecraft:tp %p 0.5 101 0.5 180 0'
+    executor: CONSOLE
+    delay: 10
+onSessionLogin: {}
+onFirstLogin: {}
+onRegister: {}
+onUnregister: {}
+onLogout: {}

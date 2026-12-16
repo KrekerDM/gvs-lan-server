@@ -1,0 +1,11 @@
+execute in minecraft:duels run kill @e[x=475,y=60,z=219,dx=74,dy=100,dz=74,type=item]
+execute in minecraft:duels run kill @e[x=475,y=60,z=219,dx=74,dy=100,dz=74,type=arrow]
+execute in minecraft:duels run kill @e[x=475,y=60,z=219,dx=74,dy=100,dz=74,type=experience_orb]
+execute in minecraft:duels run kill @e[x=475,y=60,z=219,dx=74,dy=100,dz=74,type=ender_pearl]
+execute in minecraft:duels run kill @e[x=475,y=60,z=219,dx=74,dy=100,dz=74,type=wind_charge]
+execute in minecraft:duels run kill @e[x=475,y=60,z=219,dx=74,dy=100,dz=74,type=splash_potion]
+execute in minecraft:duels run kill @e[x=475,y=60,z=219,dx=74,dy=100,dz=74,type=falling_block]
+scoreboard players set duels_uhc_1 gvs_y 141
+data modify storage gvs:reset duels_uhc_1.y set value 141
+schedule function gvs:layers/duels_uhc_1 1t replace
+scoreboard players set duels_uhc_1 gvs_dirty 0

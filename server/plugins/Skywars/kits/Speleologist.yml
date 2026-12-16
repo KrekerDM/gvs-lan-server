@@ -1,0 +1,58 @@
+inventory:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:stone
+  count: 16
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:iron_pickaxe
+  count: 1
+  components:
+    minecraft:enchantments: '{"minecraft:efficiency":3}'
+  schema_version: 1
+armor:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+requirePermission: true
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:iron_pickaxe
+  count: 1
+  schema_version: 1
+lockedIcon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:barrier
+  count: 1
+  schema_version: 1
+position: 6
+page: 2
+name: Grottegraver
+enabled: true
+lores:
+  unlocked:
+  - '&7Grav raskt med en'
+  - '&7jernhakke med effektivitet III'
+  locked: '&cDette kitet er låst.'
+gameSettings:
+  noRegen: false
+  noPvp: false
+  soupPvp: false
+  noFallDamage: false
+filename: Speleologist

@@ -1,0 +1,234 @@
+Parkour: 
+   Prefix: '&8[&aParkour&8] &7'
+   SignHeader: '&8[&aParkour&8]'
+   ConfigReloaded: The config has been reloaded.
+   SignRemoved: Parkour sign removed!
+   SignCreated: '&b%VALUE% &fsign created.'
+   Heading: '&8-- &6&l%VALUE% &8--'
+   Join: 'Parkouren har startet. Kom deg til toppen!'
+   JoinLives: '&7Du har &e%VALUE% &7liv på denne banen.'
+   JoinTime: '&7Du har &e%VALUE% &7på deg.'
+   JoinLivesAndTime: '&7Du har &e%MAXTIME% &7og &e%LIVES% &7liv på deg.'
+   TimerStarted: 'Tiden går!'
+   Restarting: 'Starter på nytt'
+   Leave: 'Du forlot parkouren.'
+   Created: '&b%VALUE% &fhas been created!'
+   CheckpointCreated: Checkpoint &3%CHECKPOINT% &fhas been set on &b%COURSE%&f!
+   WhenReady: '&7Once you have finished editing &b%VALUE%&7, enter &b/pa ready %VALUE%'
+   Delete: '&b%VALUE% &fhas been deleted!'
+   DeleteCheckpoint: Checkpoint &b%CHECKPOINT% &fwas deleted on &b%COURSE%
+   Reset: '&b%VALUE% &fhas been reset!'
+   JoinBroadcast: '&f%PLAYER% &7startet parkouren.'
+   FinishBroadcast: '&f%PLAYER% &7klarte parkouren på &e%TIME% &7med &e%DEATHS% &7fall.'
+   FinishCourse1: '&eDu klarte parkouren!'
+   FinishCourse2: '&7Tid: &e%TIME%&7, fall: &e%DEATHS%'
+   JoinLocation: 'Du er tilbake der du var.'
+   Continue: 'Du fortsetter der du slapp.'
+   TimeReset: 'Tiden er nullstilt.'
+   Teleport: 'Du ble teleportert til &e%VALUE%'
+   MaxDeaths: 'Du har brukt opp alle livene: &e%VALUE%'
+   MaxTime: 'Tiden er ute: %VALUE%'
+   Die1: 'Du falt! Tilbake til start.'
+   Die2: 'Du falt! Tilbake til sjekkpunkt &e%VALUE%'
+   Die3: 'Du falt! Tilbake til sjekkpunktet ditt.'
+   LifeCount: '&e%VALUE% &7liv igjen.'
+   Playing: ' &f%PLAYER% &8- &7%COURSE% &8fall: &7%DEATHS% &8tid: &7%TIME%'
+   RewardLevel: Your level has been set to &b%LEVEL% &ffor completing &b%COURSE%&f!
+   RewardRank: Your rank has been set to %VALUE%
+   RankInfo: '* For ParkourLevel &b%LEVEL% &fyou earn: %RANK%'
+   RewardParkoins: '&b%AMOUNT% &fParkoins rewarded! New total: &7%TOTAL%'
+   Countdown: 'Starter om &e%VALUE% &7sekunder...'
+   Go: 'Kjør!'
+   BestTime: 'Ny personlig rekord!'
+   CourseRecord: 'Ny rekord for hele serveren!'
+   LeaderboardHeading: 'Parkour: topp %AMOUNT% (%COURSE%)'
+   LeaderboardEntry: '%POSITION%) &f%PLAYER% &7på &e%TIME%&7, &e%DEATHS% &7fall'
+   QuietOn: 'Stille modus: &ePÅ'
+   QuietOff: 'Stille modus: &eAV'
+   TestModeOn: 'Test Mode: &bON&f. Simulating &b%VALUE%&f ParkourKit.'
+   TestModeOff: 'Test Mode: &bOFF'
+   AlreadyCompleted: 'Du har allerede klart denne banen.'
+   Question: 'Skriv &e/pa yes &7for å bekrefte eller &e/pa no &7for å avbryte.'
+   Challenge: 
+      Created: Challenge for &b%VALUE% &fcreated
+      StartCommand: When ready, enter &b/pa challenge start
+      Wager: ', &fwith a wager of &b%VALUE%&f!'
+      InviteSent: A Challenge invite was sent to &b%VALUE%&f!
+      InviteReceived: You have been Challenged to &b%COURSE% &fby &b%PLAYER%&f!
+      InviteReceivedWager: The wager is set to &b%VALUE%&f!
+      AcceptDecline: To accept &a/pa accept &for &c/pa decline &fto decline.
+      Joined: You have accepted a Challenge on &b%VALUE%&f. Please wait until the host starts.
+      Terminated: '&b%VALUE% &fhas terminated the challenge!'
+      Forfeited: '&b%VALUE% &fhas forfeited the challenge. Complete the course to win!'
+      Quit: You have forfeited the challenge. Another player must complete the course to win!
+      Winner: Congratulations! You won the challenge on &b%VALUE%!
+      WinnerWager: You have been rewarded &b%VALUE% &ffor winning the wager!
+      Loser: '&b%PLAYER% &fhas completed &b%COURSE% &fbefore you!'
+      LoserWager: You have had &b%VALUE% &fdeducted from your balance!
+Event: 
+   Join: This server uses &bParkour &3%VALUE%
+   Checkpoint: 'Sjekkpunkt &e%CURRENT% &8/ &7%TOTAL%'
+   FreeCheckpoints: 'Sjekkpunkt lagret'
+   AllCheckpoints: 'Alle sjekkpunkter klart!'
+   HideAll1: 'Alle spillerne er synlige igjen.'
+   HideAll2: 'Alle andre spillere er skjult.'
+   Chat: '&8[&7%RANK%&8] &f%PLAYER%&8:&e %MESSAGE%'
+   DefaultRank: 'Nybegynner'
+Error: 
+   NotOnCourse: 'Du er ikke på denne banen.'
+   NotOnAnyCourse: 'Du er ikke på noen bane.'
+   TooMany: 'For mange argumenter! (%VALUE%)'
+   TooLittle: 'For få argumenter! (%VALUE%)'
+   Exist: This course already exists!
+   NoExist: '&e%VALUE% &7finnes ikke.'
+   Command: 'Andre kommandoer er slått av i parkouren. Forlat med /pa leave'
+   Sign: 'Andre skilt er slått av i parkouren.'
+   WrongWorld: 'Du er i feil verden.'
+   WorldTeleport: 'Du kan ikke teleportere til en annen verden nå.'
+   RequiredLvl: 'Du må være nivå &e%VALUE% &7for å starte.'
+   NotReady: 'Denne banen er ikke klar ennå.'
+   NotReadyWarning: 'Denne banen er ikke klar ennå.'
+   SignProtected: 'Dette skiltet er beskyttet.'
+   Syntax: '&cInvalid Syntax: &3/pa &b%COMMAND% &e%ARGUMENTS%'
+   UnknownSignCommand: Unknown sign command!
+   UnknownCommand: 'Ukjent kommando.'
+   UnknownPlayer: 'Ukjent spiller.'
+   UnknownMaterial: 'Unknown Material: &4%VALUE%&c'
+   UnknownPotionEffectType: 'Unknown Potion Effect type: &4%VALUE%&c'
+   UnknownLobby: '%VALUE% lobby does not exist!'
+   UnknownWorld: The requested world doesn't exist.
+   UnknownParkourKit: Unknown ParkourKit.
+   UnknownCheckpoint: Unknown or invalid Checkpoint.
+   Cheating1: 'Ikke jukse!'
+   Cheating2: '&lDu må ta alle &e&l%VALUE% &7&lsjekkpunktene!'
+   MissedCheckpoints: 'Du hoppet over &e%VALUE% &7sjekkpunkter!'
+   Cooldown: 'Rolig! Vent &e%VALUE% &7sekunder til.'
+   PrizeCooldown: You have to wait &b%VALUE% &fbefore you can receive this prize again!
+   NoQuestion: 'Du har ikke fått noe spørsmål.'
+   JoiningAnotherCourse: 'Du kan ikke starte en annen bane nå.'
+   PluginNotLinked: '&b%VALUE% &fhas not been linked.'
+   NoPermission: 'Du har ikke lov til dette.'
+   InvalidAmount: 'Skriv et tall.'
+   InvalidQuestionAnswer: 'Ugyldig svar.'
+   QuestionAnswerChoices: 'Skriv &e/pa yes &7eller &e/pa no'
+   LimitExceeded: 'Banen er full.'
+   InvalidSession: 'Økten din er ugyldig. Start på nytt.'
+   ChallengeOnly: This Course is limited to Challenges only.
+   OnChallenge: You are already in a Challenge.
+   InvalidValue: 'Skriv en gyldig verdi.'
+   DisabledCommand: 'Denne kommandoen er slått av.'
+Help: 
+   Command: Use &b/pa help &9%VALUE% &fto learn more about the command.
+   Commands: To display the commands menu, enter &b/pa cmds
+   ConsoleCommands: To display all commands, enter &f/pac cmds
+   SignCommands: To display the sign commands menu, enter &b/pa cmds signs
+   CommandSyntax: '&7Syntax: &f/pa %VALUE%'
+   ConsoleCommandSyntax: '&7Syntax: &f%VALUE%'
+   CommandExamples: '&7Examples:'
+   CommandUsage: '&3/pa &b%COMMAND%&e%ARGUMENTS% &0: &f%TITLE%'
+   SignUsage: '&b%COMMAND% &e%SHORTCUT% &0: &f%DESCRIPTION%'
+   DisplayValue: '%TITLE%: &b%VALUE%'
+ParkourTool: 
+   LastCheckpoint: 
+      Info: '&7SHIFT + &ehøyreklikk for siste sjekkpunkt'
+   HideAll: 
+      Info: '&7SHIFT + &ehøyreklikk for å skjule andre'
+   HideAllEnabled: 
+      Info: '&7SHIFT + &ehøyreklikk for å vise andre'
+   Leave: 
+      Info: '&7SHIFT + &ehøyreklikk for å forlate parkouren'
+   Restart: 
+      Info: '&7SHIFT + &ehøyreklikk for å starte på nytt'
+   RestartConfirmation: 'Bruk verktøyet igjen for å bekrefte.'
+   Freedom: 
+      Info: '&6Freedom Tool'
+   Rockets: 
+      Info: '&6Right click to launch rocket'
+      Cooldown: '&b%VALUE% &fseconds remaining to reload rocket.'
+Other: 
+   Kit: '&b%VALUE% &fParkourKit received!'
+   PropertySet: The &3%PROPERTY% &ffor &3%COURSE% &fwas set to &b%VALUE%&f!
+Lobby: 
+   Joined: 'Du er tilbake i lobbyen.'
+   JoinedOther: 'Du er tilbake i lobbyen &e%VALUE%'
+   Created: '&b%VALUE% &flobby created.'
+   RequiredLevelSet: You have set the required ParkourLevel to &b%VALUE%&f.
+Scoreboard: 
+   MainHeading: '&a&lParkour'
+   TitleFormat: '&7%VALUE%'
+   TextFormat: '&e%VALUE%'
+   NotCompleted: 'Ikke klart ennå'
+   CourseNameTitle: 'Bane:'
+   BestTimeEverTitle: 'Beste tid:'
+   BestTimeEverNameTitle: 'Beste spiller:'
+   MyBestTimeTitle: 'Min beste tid:'
+   CurrentDeathsTitle: 'Fall:'
+   RemainingDeathsTitle: 'Liv igjen:'
+   CheckpointsTitle: 'Sjekkpunkter:'
+   LiveTimerTitle: 'Tid:'
+   TimeRemainingTitle: 'Tid igjen:'
+Economy: 
+   Insufficient: You require at least &b%AMOUNT% &fbefore joining &b%COURSE%
+   Fee: '&b%AMOUNT% &fhas been deducted from your balance for joining &b%COURSE%'
+   Reward: You earned &b%AMOUNT% &ffor completing &b%COURSE%&f!
+Kit: 
+   Speed: '&bSpeed Block'
+   Climb: '&bClimb Block'
+   Launch: '&bLaunch Block'
+   Finish: '&bFinish Block'
+   Norun: '&bNoRun Block'
+   Nofall: '&bNoFall Block'
+   Nopotion: '&bNoPotion Block'
+   Sign: '&bSign'
+   Death: '&bDeath Block'
+   Bounce: '&bBounce Block'
+   Repulse: '&bRepulse Block'
+   Potion: '&bPotion Block'
+Mode: 
+   Freedom: 
+      JoinText: '&6Freedom Tool &f- Right click: &2Save&f, Left click: &5Load'
+      Save: Position saved
+      Load: Position loaded
+   Rockets: 
+      JoinText: Use the Rocket Launcher to launch yourself.
+      MaxRockets: You have been given &b%VALUE% &frockets to use on this course.
+      RocketsExhausted: You have run out of Rockets!
+PlaceholderAPI: 
+   UnknownCourse: 'Ukjent bane'
+   InvalidSyntax: 'Ugyldig'
+   NoTimeRecorded: '---'
+   CurrentCourseCompleted: 'ja'
+   CurrentCourseNotCompleted: 'nei'
+   TopTenResult: '&7%POSITION%) &f%PLAYER%&7 på &e%TIME%'
+   TopFirstPlaceResult: '&7%POSITION%) &f%PLAYER%&7 - &e%AMOUNT%'
+   CourseActive: 'Åpen'
+   CourseInactive: 'Stengt'
+   CheckpointHologram: 'Sjekkpunkt &e%VALUE%'
+   NoPrizeCooldown: 'Premie klar'
+   PlayerNotFound: 'Ingen ennå'
+GUI: 
+   JoinCourses: 
+      Heading: 'Parkourbaner'
+      Setup: 
+         Line1: '         '
+         Line2: ' GGGGGGG '
+         Line3: '  12 34  '
+      Description: '&eStart &e%VALUE%'
+      Players: 'Spillere: &e%VALUE%'
+      Checkpoints: 'Sjekkpunkter: &e%VALUE%'
+      Completed: 'Klart: &e%VALUE%'
+   CourseSettings: 
+      Heading: '%VALUE% Settings'
+      Setup: 
+         Line1: qwertyuio
+         Line2: asdfghjkl
+         Line3: 'zxcvbnm  '
+Display: 
+   Day: '%VALUE% dag'
+   Days: '%VALUE% dager'
+   Hour: '%VALUE% time'
+   Hours: '%VALUE% timer'
+   Minute: '%VALUE% minutt'
+   Minutes: '%VALUE% minutter'
+   Second: '%VALUE% sekund'
+   Seconds: '%VALUE% sekunder'

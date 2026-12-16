@@ -1,0 +1,19 @@
+args:
+  name:
+  - bw_solo
+  triggerblock:
+  - LIGHT
+  command:
+  - queue leave
+  - bw join bw_solo
+  - bw join bw_solo2
+maxLoc:
+  posX: -19
+  posY: 94
+  posZ: 7
+  worldName: lobby
+minLoc:
+  posX: -21
+  posY: 92
+  posZ: 5
+  worldName: lobby

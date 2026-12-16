@@ -1,0 +1,254 @@
+# List of global tags:
+# %nl% - Goes to new line.
+# %username% - Replaces the username of the player receiving the message.
+# %displayname% - Replaces the nickname (and colors) of the player receiving the message.
+
+# Registration
+registration:
+  register_request: '&7Lag et passord med &e/register <passord> <passord>'
+  command_usage: '&cBruk: /register <passord> <passord>'
+  reg_only: '&cBare registrerte spillere kan bli med. Spør en admin.'
+  kicked_admin_registered: 'En admin registrerte deg. Logg inn på nytt.'
+  success: '&aDu er registrert. Velkommen!'
+  disabled: '&cRegistrering er slått av.'
+  name_taken: '&cDette navnet er allerede registrert. Logg inn med /login <passord>'
+
+# Password errors on registration
+password:
+  match_error: '&cPassordene er ikke like. Prøv igjen.'
+  name_in_password: '&cDu kan ikke bruke navnet ditt som passord.'
+  unsafe_password: '&cDette passordet er for enkelt. Velg et annet.'
+  forbidden_characters: '&cPassordet har tegn som ikke er lov. Lov: %valid_chars'
+  wrong_length: '&cPassordet må ha 5 til 30 tegn.'
+
+# Login
+login:
+  command_usage: '&cBruk: /login <passord>'
+  wrong_password: '&cFeil passord.'
+  success: '&aDu er logget inn. Velkommen tilbake!'
+  login_request: '&7Logg inn med &e/login <passord>'
+  timeout_error: '&cDu brukte for lang tid på å logge inn. Koble til på nytt.'
+
+# Errors
+error:
+  unregistered_user: '&cDenne spilleren er ikke registrert.'
+  denied_command: '&cLogg inn først.'
+  denied_chat: '&cLogg inn før du skriver i chatten.'
+  not_logged_in: '&cDu er ikke logget inn.'
+  tempban_max_logins: '&cDu er stengt ute en stund fordi du skrev feil passord for mange ganger.'
+  max_registration: '&cDu har registrert for mange kontoer (%reg_count/%max_acc %reg_names).'
+  no_permission: '&cDu har ikke lov til dette.'
+  unexpected_error: '&cNoe gikk galt. Si fra til en admin.'
+  kick_for_vip: '&7En VIP-spiller kom inn da serveren var full.'
+  logged_in: '&cDu er allerede logget inn.'
+  kick_unresolved_hostname: '&cNoe gikk galt med tilkoblingen. Prøv igjen.'
+
+# AntiBot
+antibot:
+  kick_antibot: 'Mange kobler til akkurat nå. Vent noen minutter og prøv igjen.'
+  auto_enabled: '&c[AntiBot] Slått på fordi mange kobler til samtidig.'
+  auto_disabled: '&a[AntiBot] Slått av etter %m minutter.'
+
+unregister:
+  success: '&7Kontoen er slettet.'
+  command_usage: '&cBruk: /unregister <passord>'
+
+# Other messages
+misc:
+  accounts_owned_self: 'Du har %count kontoer:'
+  accounts_owned_other: 'Spilleren %name har %count kontoer:'
+  account_not_activated: '&cKontoen er ikke aktivert ennå.'
+  password_changed: '&aPassordet er endret.'
+  logout: '&7Du er logget ut.'
+  reload: '&aOppsett og database er lastet på nytt.'
+  usage_change_password: '&cBruk: /changepassword <gammelt passord> <nytt passord>'
+
+# Session messages
+session:
+  invalid_session: '&cIP-adressen din er endret. Logg inn på nytt.'
+  valid_session: '&aDu er logget inn automatisk.'
+
+# Error messages when joining
+on_join_validation:
+  name_length: '&cNavnet ditt er for kort eller for langt.'
+  characters_in_name: '&cNavnet ditt har tegn som ikke er lov. Lov: %valid_chars'
+  country_banned: '&cDu kan ikke koble til fra dette landet.'
+  not_owner_error: 'Dette er ikke din konto. Velg et annet navn.'
+  kick_full_server: '&cServeren er full. Prøv igjen senere.'
+  same_nick_online: '&cEn spiller med samme navn er allerede på serveren.'
+  invalid_name_case: 'Logg inn som %valid, ikke %invalid. Store og små bokstaver teller.'
+  same_ip_online: 'En spiller fra samme IP er allerede inne.'
+  quick_command: 'Du skrev en kommando for fort. Koble til på nytt og vent litt.'
+
+# Email
+email:
+  usage_email_add: '&cBruk: /email add <e-post> <e-post>'
+  usage_email_change: '&cBruk: /email change <gammel e-post> <ny e-post>'
+  new_email_invalid: '&cDen nye e-posten er ugyldig.'
+  old_email_invalid: '&cDen gamle e-posten er ugyldig.'
+  invalid: '&cUgyldig e-post.'
+  added: '&aE-posten er lagt til.'
+  request_confirmation: '&cBekreft e-posten din.'
+  changed: '&aE-posten er endret.'
+  email_show: '&7E-posten din er: &e%email'
+  incomplete_settings: 'E-post er ikke satt opp på denne serveren.'
+  already_used: '&cDenne e-posten er allerede i bruk.'
+  send_failure: 'E-posten kunne ikke sendes. Si fra til en admin.'
+  no_email_for_account: '&7Du har ingen e-post på kontoen.'
+  add_email_request: '&7Du kan legge til e-post med /email add <e-post> <e-post>'
+  change_password_expired: 'Du kan ikke endre passordet med denne kommandoen lenger.'
+  email_cooldown_error: '&cEn e-post ble sendt nylig. Vent %time før du sender en ny.'
+  add_not_allowed: '&cDu kan ikke legge til e-post.'
+  change_not_allowed: '&cDu kan ikke endre e-post.'
+  confirm_code_sent: '&7En kode er sendt til &e%email&7. Skriv &e/email confirm <kode>&7.'
+  usage_email_confirm: '&cBruk: /email confirm <kode>'
+  confirm_wrong_code: '&cFeil kode. Prøv igjen.'
+  confirm_code_expired: '&cIngen kode venter. Start på nytt.'
+  confirm_success: '&aE-posten er bekreftet.'
+
+# Password recovery by email
+recovery:
+  forgot_password_hint: '&7Glemt passordet? Si fra til en admin.'
+  command_usage: '&cBruk: /email recovery <e-post>'
+  email_sent: '&aE-post sendt. Sjekk innboksen din.'
+  code:
+    code_sent: 'En kode for nytt passord er sendt til e-posten din.'
+    incorrect: 'Feil kode. Du har %count forsøk igjen.'
+    tries_exceeded: 'Du har brukt opp forsøkene. Skriv /email recovery <e-post> for en ny kode.'
+    correct: 'Riktig kode.'
+    change_password: 'Skriv /email setpassword <nytt passord> for å lage nytt passord nå.'
+
+# Captcha
+captcha:
+  usage_captcha: '&7Skriv &e/captcha %captcha_code &7for å logge inn.'
+  wrong_captcha: '&cFeil kode. Skriv /captcha %captcha_code'
+  valid_captcha: '&aRiktig kode.'
+  captcha_for_registration: 'Skriv /captcha %captcha_code før du registrerer deg.'
+  register_captcha_valid: '&aRiktig kode. Nå kan du bruke /register'
+
+# Verification code
+verification:
+  code_required: '&7Denne kommandoen krever en kode fra e-posten din.'
+  command_usage: '&cBruk: /verification <kode>'
+  incorrect_code: '&cFeil kode. Skriv /verification <kode> med koden fra e-posten.'
+  success: '&aDu er bekreftet.'
+  already_verified: '&aDu er allerede bekreftet.'
+  code_expired: '&7Koden er utløpt. Prøv kommandoen igjen for en ny kode.'
+  email_needed: '&7Du må legge til en e-post på kontoen først.'
+
+# Two-factor authentication
+two_factor:
+  code_created: '&7Den hemmelige koden din er %code. Skann den her: %url'
+  confirmation_required: 'Bekreft koden med /2fa confirm <kode>'
+  code_required: 'Skriv koden fra appen med /2fa code <kode>'
+  already_enabled: 'Tofaktor er allerede på.'
+  enable_error_no_code: 'Ingen kode er laget, eller den er utløpt. Skriv /2fa add'
+  enable_success: 'Tofaktor er slått på.'
+  enable_error_wrong_code: 'Feil eller utløpt kode. Skriv /2fa add'
+  not_enabled_error: 'Tofaktor er ikke på. Skriv /2fa add'
+  removed_success: 'Tofaktor er slått av.'
+  invalid_code: 'Ugyldig kode.'
+
+# Dialog UI
+dialog:
+  login:
+    title: '&6&lGVS LAN'
+    body: '&7Velkommen tilbake! Skriv passordet ditt.'
+    password: '&ePassord'
+    recovery_email: '&eE-post (kan stå tom)'
+    recovery_button: '&7Glemt passordet?'
+    button: '&aLogg inn'
+    canceled: '&cDu avbrøt innloggingen.'
+  register:
+    title: '&6&lGVS LAN'
+    body: '&7Velkommen! Lag et passord på minst 5 tegn. Du trenger det hver gang du kobler til.'
+    password: '&ePassord'
+    confirm_password: '&eSkriv passordet igjen'
+    email: '&eE-post'
+    confirm_email: '&eSkriv e-posten igjen'
+    button: '&aRegistrer'
+    canceled: '&cDu avbrøt registreringen.'
+  two_factor:
+    title: '&6&lTofaktor'
+    body: '&7Åpne appen og skriv koden på 6 sifre.'
+    code: '&eKode'
+    button: '&aBekreft'
+  recovery:
+    title: '&6&lNytt passord'
+    body: '&7Skriv e-posten din, så får du en kode.'
+    email: '&eE-post'
+    button: '&aSend kode'
+
+  button:
+    cancel: '&cAvbryt'
+
+# Time units
+time:
+  second: 'sekund'
+  seconds: 'sekunder'
+  minute: 'minutt'
+  minutes: 'minutter'
+  hour: 'time'
+  hours: 'timer'
+  day: 'dag'
+  days: 'dager'
+
+# Command validation messages
+command:
+  player_only: '&cBare spillere kan bruke denne kommandoen.'
+  player_only_alternative: '&cBare for spillere. Bruk %alternative i stedet.'
+  failed_to_parse: '&cKunne ikke lese kommandoen.'
+  unknown: '&cUkjent kommando.'
+  incorrect_arguments: '&cFeil bruk av kommandoen.'
+  did_you_mean: '&7Mente du &e%cmd&7?'
+  see_help: '&7Skriv &e/%cmd &7for hjelp.'
+  detailed_help: '&7Hjelp: &e/%cmd'
+
+# Admin command messages
+admin:
+  force_login:
+    player_offline: '&cPlayer needs to be online!'
+    forbidden: '&cYou cannot force login the player %name!'
+    success: '&2Force login for %name performed!'
+  accounts:
+    ip_not_found: '&cThis IP does not exist in the database.'
+    single_account: '&2%name is a single account player.'
+    no_last_ip: '&cNo known last IP address for player.'
+  email_show: '&2%name''s email: %email'
+  antibot:
+    status: '&2AntiBot status: %status'
+    override_enabled: '&2AntiBot Manual Override: enabled!'
+    override_disabled: '&2AntiBot Manual Override: disabled!'
+    invalid_mode: '&cInvalid AntiBot mode!'
+  reload:
+    db_type_change: '&eNote: cannot change database type during /authme reload.'
+    error: '&cError occurred during reload of AuthMe.'
+  spawn:
+    set_success: '&2Correctly defined new spawn point.'
+    set_fail: '&cSetSpawn has failed, please retry.'
+    first_set_success: '&2Correctly defined new first spawn point.'
+    first_set_fail: '&cSetFirstSpawn has failed, please retry.'
+    not_defined: '&cSpawn has failed, please try to define the spawn.'
+    first_not_defined: '&cFirst spawn has failed, please try to define the first spawn.'
+
+# Premium mode
+premium:
+  feature_disabled: '&cPremium er ikke slått på her.'
+  account_not_found: '&cFant ingen Mojang-konto med navnet ditt.'
+  already_enabled: '&7Premium er allerede på for kontoen din.'
+  enable_success: '&aPremium er på. Du slipper passord neste gang.'
+  not_enabled: '&7Premium er ikke på for kontoen din.'
+  disable_success: '&aPremium er av. Du må bruke passord igjen.'
+  error: '&cKunne ikke sjekke premium. Prøv igjen senere.'
+  admin:
+    not_registered: '&c%name is not registered.'
+    already_enabled: '&ePremium mode is already enabled for %name.'
+    account_not_found: '&cNo Mojang account found for %name.'
+    enable_success: '&2Premium mode enabled for %name.'
+    not_enabled: '&ePremium mode is not enabled for %name.'
+    disable_success: '&2Premium mode disabled for %name.'
+    impostor_kicked: '&eA player online as %name had a mismatched UUID and has been kicked.'
+    kick_reason: '&cEn admin endret premium for kontoen din. Koble til på nytt.'
+    pending: '&ePremium verification pending for %name. They must reconnect to confirm ownership of the Mojang account.'
+  pending_kick: '&7Koble til på nytt for å bekrefte Mojang-kontoen.'
+  pending_fail: '&cPremium-sjekken feilet. Logg inn med passord.'

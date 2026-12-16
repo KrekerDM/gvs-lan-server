@@ -1,0 +1,84 @@
+inventory:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:diamond_hoe
+  count: 1
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:wheat
+  count: 12
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:bone_meal
+  count: 32
+  components:
+    minecraft:damage: '0'
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:egg
+  count: 16
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:chicken_spawn_egg
+  count: 10
+  components:
+    minecraft:damage: '0'
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:water_bucket
+  count: 1
+  schema_version: 1
+armor:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:chainmail_chestplate
+  count: 1
+  components:
+    minecraft:enchantments: '{"minecraft:projectile_protection":2}'
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+requirePermission: true
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:diamond_hoe
+  count: 1
+  schema_version: 1
+lockedIcon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:barrier
+  count: 1
+  schema_version: 1
+position: 20
+page: 1
+name: Bonde
+enabled: true
+lores:
+  unlocked:
+  - '&7Start med mye som hjelper deg'
+  - '&7å lage mat for å overleve, og'
+  - '&7egg til å forsvare deg med'
+  locked: '&cDette kitet er låst.'
+gameSettings:
+  noRegen: false
+  noPvp: false
+  soupPvp: false
+  noFallDamage: false
+filename: Farmer

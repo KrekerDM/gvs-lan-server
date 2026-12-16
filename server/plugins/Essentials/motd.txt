@@ -1,0 +1,3 @@
+&6&lGVS LAN &8| &7Velkommen, &f{PLAYER}&7!
+&7Hopp ned i et av hullene i lobbyen for å spille.
+&7Spillere pålogget: &e{ONLINE}

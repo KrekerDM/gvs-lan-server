@@ -1,0 +1,694 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  bw_solo:
+    type: TEXT
+    location:
+      world: lobby
+      x: -17.5
+      y: 103.5
+      z: 6.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <red><bold>BedWars solo</bold>
+    - <gray>Hopp ned i hullet
+    - '<gray>Spillere: <yellow>%bedwars_game_bw_solo_players%<gray>/6 + <yellow>%bedwars_game_bw_solo2_players%<gray>/6'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+  bw_duo:
+    type: TEXT
+    location:
+      world: lobby
+      x: -17.5
+      y: 103.5
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <red><bold>BedWars duo</bold>
+    - <gray>Hopp ned i hullet
+    - '<gray>Spillere: <yellow>%bedwars_game_bw_duo_players%<gray>/12'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+  bw_trio:
+    type: TEXT
+    location:
+      world: lobby
+      x: -17.5
+      y: 103.5
+      z: -5.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <red><bold>BedWars trio</bold>
+    - <gray>Hopp ned i hullet
+    - '<gray>Spillere: <yellow>%bedwars_game_bw_trio_players%<gray>/18 + <yellow>%bedwars_game_bw_trio2_players%<gray>/18'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+  sw_solo:
+    type: TEXT
+    location:
+      world: lobby
+      x: 18.5
+      y: 103.5
+      z: -5.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <aqua><bold>SkyWars solo</bold>
+    - <gray>Hopp ned i hullet
+    - '<gray>Venter: <yellow>%swr_players_waiting_solo%'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+  sw_duo:
+    type: TEXT
+    location:
+      world: lobby
+      x: 18.5
+      y: 103.5
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <aqua><bold>SkyWars duo</bold>
+    - <gray>Hopp ned i hullet
+    - <gray>Lag på <yellow>2
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  sw_trio:
+    type: TEXT
+    location:
+      world: lobby
+      x: 18.5
+      y: 103.5
+      z: 6.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <aqua><bold>SkyWars trio</bold>
+    - <gray>Hopp ned i hullet
+    - <gray>Lag på <yellow>3
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  murder:
+    type: TEXT
+    location:
+      world: lobby
+      x: 0.5
+      y: 103.5
+      z: 18.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <dark_red><bold>Murder Mystery</bold>
+    - <gray>Hopp ned i hullet
+    - <yellow>6 <gray>til <yellow>16 <gray>spillere
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  duels:
+    type: TEXT
+    location:
+      world: lobby
+      x: 0.5
+      y: 103.5
+      z: -17.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <gold><bold>Dueller 1 mot 1</bold>
+    - <gray>Hopp ned og velg kit
+    - <gray>eller skriv <yellow>/duel <navn>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  title_bw:
+    type: TEXT
+    location:
+      world: lobby
+      x: -29.5
+      y: 110.5
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 4.0
+    scale_y: 4.0
+    scale_z: 4.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <red><bold>BedWars</bold>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  title_sw:
+    type: TEXT
+    location:
+      world: lobby
+      x: 30.5
+      y: 117.5
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 4.0
+    scale_y: 4.0
+    scale_z: 4.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <aqua><bold>SkyWars</bold>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  title_mm:
+    type: TEXT
+    location:
+      world: lobby
+      x: 0.5
+      y: 118.5
+      z: 30.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 4.0
+    scale_y: 4.0
+    scale_z: 4.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <dark_red><bold>Murder Mystery</bold>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  top_bw_wins:
+    type: TEXT
+    location:
+      world: lobby
+      x: -26.5
+      y: 103.0
+      z: -7.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '<red><bold>BedWars: seire</bold>'
+    - ''
+    - <gold>1. <white>%ajlb_lb_bedwars_stats_wins_1_alltime_name% <gray>- <yellow>%ajlb_lb_bedwars_stats_wins_1_alltime_value%
+    - <#C0C0C0>2. <white>%ajlb_lb_bedwars_stats_wins_2_alltime_name% <gray>- <yellow>%ajlb_lb_bedwars_stats_wins_2_alltime_value%
+    - <#CD7F32>3. <white>%ajlb_lb_bedwars_stats_wins_3_alltime_name% <gray>- <yellow>%ajlb_lb_bedwars_stats_wins_3_alltime_value%
+    - <gray>4. <white>%ajlb_lb_bedwars_stats_wins_4_alltime_name% <gray>- <yellow>%ajlb_lb_bedwars_stats_wins_4_alltime_value%
+    - <gray>5. <white>%ajlb_lb_bedwars_stats_wins_5_alltime_name% <gray>- <yellow>%ajlb_lb_bedwars_stats_wins_5_alltime_value%
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 15000
+    background: transparent
+  top_bw_beds:
+    type: TEXT
+    location:
+      world: lobby
+      x: -26.5
+      y: 103.0
+      z: 8.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '<red><bold>BedWars: senger</bold>'
+    - ''
+    - <gold>1. <white>%ajlb_lb_bedwars_stats_destroyed_beds_1_alltime_name% <gray>-
+      <yellow>%ajlb_lb_bedwars_stats_destroyed_beds_1_alltime_value%
+    - <#C0C0C0>2. <white>%ajlb_lb_bedwars_stats_destroyed_beds_2_alltime_name% <gray>-
+      <yellow>%ajlb_lb_bedwars_stats_destroyed_beds_2_alltime_value%
+    - <#CD7F32>3. <white>%ajlb_lb_bedwars_stats_destroyed_beds_3_alltime_name% <gray>-
+      <yellow>%ajlb_lb_bedwars_stats_destroyed_beds_3_alltime_value%
+    - <gray>4. <white>%ajlb_lb_bedwars_stats_destroyed_beds_4_alltime_name% <gray>-
+      <yellow>%ajlb_lb_bedwars_stats_destroyed_beds_4_alltime_value%
+    - <gray>5. <white>%ajlb_lb_bedwars_stats_destroyed_beds_5_alltime_name% <gray>-
+      <yellow>%ajlb_lb_bedwars_stats_destroyed_beds_5_alltime_value%
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 15000
+    background: transparent
+  top_sw_wins:
+    type: TEXT
+    location:
+      world: lobby
+      x: 27.5
+      y: 103.0
+      z: 8.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '<aqua><bold>SkyWars: seire</bold>'
+    - ''
+    - <gold>1. <white>%ajlb_lb_swr_wins_1_alltime_name% <gray>- <yellow>%ajlb_lb_swr_wins_1_alltime_value%
+    - <#C0C0C0>2. <white>%ajlb_lb_swr_wins_2_alltime_name% <gray>- <yellow>%ajlb_lb_swr_wins_2_alltime_value%
+    - <#CD7F32>3. <white>%ajlb_lb_swr_wins_3_alltime_name% <gray>- <yellow>%ajlb_lb_swr_wins_3_alltime_value%
+    - <gray>4. <white>%ajlb_lb_swr_wins_4_alltime_name% <gray>- <yellow>%ajlb_lb_swr_wins_4_alltime_value%
+    - <gray>5. <white>%ajlb_lb_swr_wins_5_alltime_name% <gray>- <yellow>%ajlb_lb_swr_wins_5_alltime_value%
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 15000
+    background: transparent
+  top_sw_kills:
+    type: TEXT
+    location:
+      world: lobby
+      x: 27.5
+      y: 103.0
+      z: -7.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '<aqua><bold>SkyWars: drap</bold>'
+    - ''
+    - <gold>1. <white>%ajlb_lb_swr_kills_1_alltime_name% <gray>- <yellow>%ajlb_lb_swr_kills_1_alltime_value%
+    - <#C0C0C0>2. <white>%ajlb_lb_swr_kills_2_alltime_name% <gray>- <yellow>%ajlb_lb_swr_kills_2_alltime_value%
+    - <#CD7F32>3. <white>%ajlb_lb_swr_kills_3_alltime_name% <gray>- <yellow>%ajlb_lb_swr_kills_3_alltime_value%
+    - <gray>4. <white>%ajlb_lb_swr_kills_4_alltime_name% <gray>- <yellow>%ajlb_lb_swr_kills_4_alltime_value%
+    - <gray>5. <white>%ajlb_lb_swr_kills_5_alltime_name% <gray>- <yellow>%ajlb_lb_swr_kills_5_alltime_value%
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 15000
+    background: transparent
+  top_mm_wins:
+    type: TEXT
+    location:
+      world: lobby
+      x: -7.5
+      y: 103.0
+      z: 27.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '<dark_red><bold>Murder Mystery: seire</bold>'
+    - ''
+    - <gold>1. <white>%ajlb_lb_murdermystery_user_statistic_wins_1_alltime_name% <gray>-
+      <yellow>%ajlb_lb_murdermystery_user_statistic_wins_1_alltime_value%
+    - <#C0C0C0>2. <white>%ajlb_lb_murdermystery_user_statistic_wins_2_alltime_name%
+      <gray>- <yellow>%ajlb_lb_murdermystery_user_statistic_wins_2_alltime_value%
+    - <#CD7F32>3. <white>%ajlb_lb_murdermystery_user_statistic_wins_3_alltime_name%
+      <gray>- <yellow>%ajlb_lb_murdermystery_user_statistic_wins_3_alltime_value%
+    - <gray>4. <white>%ajlb_lb_murdermystery_user_statistic_wins_4_alltime_name% <gray>-
+      <yellow>%ajlb_lb_murdermystery_user_statistic_wins_4_alltime_value%
+    - <gray>5. <white>%ajlb_lb_murdermystery_user_statistic_wins_5_alltime_name% <gray>-
+      <yellow>%ajlb_lb_murdermystery_user_statistic_wins_5_alltime_value%
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 15000
+    background: transparent
+  top_mm_kills:
+    type: TEXT
+    location:
+      world: lobby
+      x: 8.5
+      y: 103.0
+      z: 27.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '<dark_red><bold>Murder Mystery: drap</bold>'
+    - ''
+    - <gold>1. <white>%ajlb_lb_murdermystery_user_statistic_kills_1_alltime_name%
+      <gray>- <yellow>%ajlb_lb_murdermystery_user_statistic_kills_1_alltime_value%
+    - <#C0C0C0>2. <white>%ajlb_lb_murdermystery_user_statistic_kills_2_alltime_name%
+      <gray>- <yellow>%ajlb_lb_murdermystery_user_statistic_kills_2_alltime_value%
+    - <#CD7F32>3. <white>%ajlb_lb_murdermystery_user_statistic_kills_3_alltime_name%
+      <gray>- <yellow>%ajlb_lb_murdermystery_user_statistic_kills_3_alltime_value%
+    - <gray>4. <white>%ajlb_lb_murdermystery_user_statistic_kills_4_alltime_name%
+      <gray>- <yellow>%ajlb_lb_murdermystery_user_statistic_kills_4_alltime_value%
+    - <gray>5. <white>%ajlb_lb_murdermystery_user_statistic_kills_5_alltime_name%
+      <gray>- <yellow>%ajlb_lb_murdermystery_user_statistic_kills_5_alltime_value%
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 15000
+    background: transparent
+  top_duels:
+    type: TEXT
+    location:
+      world: lobby
+      x: -9.5
+      y: 103.0
+      z: -28.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '<gold><bold>Dueller: seire</bold>'
+    - ''
+    - <gold>1. <white>%ajlb_lb_duels_wins_1_alltime_name% <gray>- <yellow>%ajlb_lb_duels_wins_1_alltime_value%
+    - <#C0C0C0>2. <white>%ajlb_lb_duels_wins_2_alltime_name% <gray>- <yellow>%ajlb_lb_duels_wins_2_alltime_value%
+    - <#CD7F32>3. <white>%ajlb_lb_duels_wins_3_alltime_name% <gray>- <yellow>%ajlb_lb_duels_wins_3_alltime_value%
+    - <gray>4. <white>%ajlb_lb_duels_wins_4_alltime_name% <gray>- <yellow>%ajlb_lb_duels_wins_4_alltime_value%
+    - <gray>5. <white>%ajlb_lb_duels_wins_5_alltime_name% <gray>- <yellow>%ajlb_lb_duels_wins_5_alltime_value%
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 15000
+    background: transparent
+  kits:
+    type: TEXT
+    location:
+      world: lobby
+      x: 10.5
+      y: 103.0
+      z: -28.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <gold><bold>Kit i duellene</bold>
+    - ''
+    - <yellow>Vanlig kamp
+    - <gray>Sverd, Øks, Bue, Pot
+    - <gray>Stridsklubbe, Spyd, Sumo, UHC
+    - ''
+    - <yellow>Gammel kamp (1.8)
+    - <gray>Sverd, Bue, Pot, Sumo, UHC
+    - ''
+    - '<gray>Forlat køen: <yellow>/queue leave'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  rules:
+    type: TEXT
+    location:
+      world: lobby
+      x: -20.5
+      y: 103.0
+      z: -15.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <gold><bold>Regler</bold>
+    - ''
+    - <gold>1. <white>Ingen juks, X-ray eller makroer
+    - <gold>2. <white>Er du ute? Ikke gi tips
+    - <gold>3. <white>Ikke se på andres skjerm
+    - <gold>4. <white>Fant du en feil? Si fra til en admin
+    - <gold>5. <white>Vær greie mot hverandre
+    - ''
+    - <gray>Admin har siste ord
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  parkour:
+    type: TEXT
+    location:
+      world: lobby
+      x: 16.5
+      y: 103.4000015258789
+      z: -34.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <green><bold>Parkour</bold>
+    - <gray>Stå på platen for å starte
+    - '<gray>Rekord: <white>%parkour_leaderboard_gvs_1_player% <yellow>%parkour_leaderboard_gvs_1_time%'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 10000
+    background: transparent
+  top_parkour:
+    type: TEXT
+    location:
+      world: lobby
+      x: 26.5
+      y: 112.5999984741211
+      z: -83.5
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '<green><bold>Parkour: beste tider</bold>'
+    - ''
+    - <gold>1. <white>%parkour_leaderboard_gvs_1_player% <gray>- <yellow>%parkour_leaderboard_gvs_1_time%
+    - <#C0C0C0>2. <white>%parkour_leaderboard_gvs_2_player% <gray>- <yellow>%parkour_leaderboard_gvs_2_time%
+    - <#CD7F32>3. <white>%parkour_leaderboard_gvs_3_player% <gray>- <yellow>%parkour_leaderboard_gvs_3_time%
+    - <gray>4. <white>%parkour_leaderboard_gvs_4_player% <gray>- <yellow>%parkour_leaderboard_gvs_4_time%
+    - <gray>5. <white>%parkour_leaderboard_gvs_5_player% <gray>- <yellow>%parkour_leaderboard_gvs_5_time%
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 10000
+    background: transparent

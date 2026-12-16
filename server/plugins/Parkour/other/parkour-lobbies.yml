@@ -1,0 +1,9 @@
+default:
+   Location:
+      world: lobby
+      world_key: minecraft:overworld
+      x: 0.5
+      y: 101.0
+      z: 0.5
+      pitch: 0.0
+      yaw: 180.0

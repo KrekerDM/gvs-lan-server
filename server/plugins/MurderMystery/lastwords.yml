@@ -1,0 +1,18 @@
+Last-Words:
+  Hologram:
+    Title: "&7Siste ord fra &f%player%&7:"
+    Content:
+      'default':
+        Message: "&eJeg kommer tilbake!"
+      'meme':
+        Message: "&eDet var ikke meg..."
+        Permission: "murdermystery.lastwords.meme"
+      'rage':
+        Message: "&eHVORFOR MEG?!"
+        Permission: "murdermystery.lastwords.rage"
+      'pro':
+        Message: "&eDet lagget..."
+        Permission: "murdermystery.lastwords.pro"
+      'hacker':
+        Message: "&eSkru av juksen din..."
+        Permission: "murdermystery.lastwords.hacker"

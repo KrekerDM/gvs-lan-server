@@ -1,0 +1,454 @@
+#    You can translate MurderMystery messages here.
+#             Color codes (&) supported.
+#
+#             Use \n to make new line
+#             Some messages like item
+#        descriptions don't support new lines
+# they are wrapped every 40 characters automatically
+#
+#     Some messages support their own placeholders
+#            like %player%, %kit% etc.
+
+#
+# Color scheme
+#
+Color:
+  Placeholder:
+    Value: "&e"
+    Number: "&e"
+    Player: "&f"
+    Other: "&e"
+  Chat:
+    Issue: "&c"
+    Messages: "&7"
+    Special-Char:
+      Contains: "[,],(,),{,},■,/,|,▸"
+      Before: "&8"
+
+
+#
+# Command messages
+#
+Commands:
+  Did-You-Mean: "%plugin_prefix% Mente du /%value%?"
+  Command-Executed: "%plugin_prefix% Ferdig."
+  Teleported-To-Lobby: "%plugin_prefix% Du er tilbake i lobbyen."
+  Removed-Game-Instance: "%color_chat_issue%%plugin_prefix% Spillet er fjernet."
+  No-Arena-Like-That: "%color_chat_issue%%plugin_prefix% Denne runden er i gang eller finnes ikke."
+  Look-At-Sign: "%color_chat_issue%%plugin_prefix% Se på et skilt for å bruke denne kommandoen."
+  Type-Arena-Name: "%color_chat_issue%%plugin_prefix% Skriv navnet på arenaen."
+  Hold-Any-Item: "%color_chat_issue%%plugin_prefix% Du må holde en gjenstand."
+  No-Free-Arenas: "%color_chat_issue%%plugin_prefix% Ingen ledige arenaer nå."
+  Only-By-Player: "%color_chat_issue%%plugin_prefix% Bare spillere kan bruke denne kommandoen."
+  Not-Playing: "%color_chat_issue%%plugin_prefix% Du må være med i et spill for å gjøre dette."
+  No-Permission: "%color_chat_issue%%plugin_prefix% Du har ikke lov til dette."
+  Player-Not-Found: "%color_chat_issue%%plugin_prefix% Spilleren %player% finnes ikke."
+  Invalid-Location-Teleport: "%color_chat_issue%%plugin_prefix% Ugyldig sted."
+  Wrong-Usage: "%color_chat_issue%%plugin_prefix% Feil bruk. Skriv %value%"
+  Admin:
+    Adjust-Statistic: "%plugin_prefix% Statistic %value% of %player% is now %number%!"
+    Reload-Success: "%plugin_prefix% Arenas reloaded!"
+    List:
+      Header: "%plugin_name% arenas: Name State Players"
+      Format: "%arena_name% %arena_state_placeholder% %arena_players_size%/%arena_max_players%"
+      No-Arenas: "%color_chat_issue%%plugin_prefix% There are no game instances!"
+    Spychat:
+      Toggled: "%plugin_prefix% Game spy chat toggled to %value%"
+  Main:
+    Header: "&8----------------{&4Murder Mystery&8}----------------"
+    Description:
+      - "&eKommandoer:"
+      - "&e/%plugin_short_command% leave&7: forlat spillet"
+      - "&e/%plugin_short_command% stats&7: se statistikken din"
+      - "&e/%plugin_short_command% top <statistikk>&7: se topp 10"
+      - "&e/%plugin_short_command% join <arena>&7: bli med i en arena"
+      - "&e/%plugin_short_command% randomjoin&7: bli med i en tilfeldig arena"
+    Admin-Bonus-Description: "&e/%plugin_short_command%&7: alle adminkommandoer"
+    Footer: "&8------------------------------------------------"
+
+
+#
+# In-Game scoreboard messages
+#
+# Please do not use more chars than the scoreboard can handle!
+# Scoreboard supports up to 122 chars for 1.14+ and 48 chars for 1.13- (COLOR CODES INCLUDED.)
+# Placeholders:
+# https://wiki.plugily.xyz/REPLACEWITHPROJECTNAME/placeholders/language
+Scoreboard:
+  Title: "&4&lMurder Mystery"
+  Roles:
+    Detective: "&eDetektiv"
+    Murderer: "&cMorder"
+    Innocent: "&7Uskyldig"
+    Dead: "&8Død"
+  Detective:
+    Alive: "Detektiven &elever"
+    Bow:
+      Dropped: "%color_chat_issue%Buen ligger på bakken"
+      Picked: "Detektiven er død"
+  Content:
+    Waiting:
+      - ""
+      - "■ Spillere | %arena_players_size%"
+      - ""
+      - "■ Trenger minst | %arena_min_players%"
+      - ""
+      - "   GVS LAN"
+    Starting:
+      - ""
+      - "■ Starter om | %arena_time%"
+      - ""
+      - "■ Spillere | %arena_players_size%"
+      - ""
+      - "■ Trenger minst | %arena_min_players%"
+      - ""
+      - "   GVS LAN"
+    # Contents of scoreboard while ingame
+    In-Game:
+      - ""
+      - "■ Rolle | %arena_player_role%"
+      - "&f"
+      - "■ Uskyldige igjen | %arena_innocent_size%"
+      - "&f"
+      - "■ Tid | %arena_time%"
+      - ""
+      - "■ %arena_detective_status%"
+      - ""
+      - "■ Poeng | %user_statistic_local_score%"
+      - ""
+      - "   GVS LAN"
+    In-Game-Murderer:
+      - ""
+      - "■ Rolle | %arena_player_role%"
+      - "&f"
+      - "■ Uskyldige igjen | %arena_innocent_size%"
+      - "&f"
+      - "■ Tid | %arena_time%"
+      - ""
+      - "■ %arena_detective_status%"
+      - ""
+      - "■ Drap | %user_statistic_local_kills%"
+      - ""
+      - "■ Poeng | %user_statistic_local_score%"
+      - ""
+      - "   GVS LAN"
+    # Contents of scoreboard while state is ending
+    Ending:
+      - "&f"
+      - "&f"
+      - "&eRUNDEN ER OVER"
+      - " "
+      - "&f"
+      - "&f"
+      - "  "
+      - "   GVS LAN"
+    # Contents of scoreboard while state is restarting
+    Restarting:
+      - "&f"
+      - "&f"
+      - "&7Arenaen gjøres klar"
+      - " "
+      - "&f"
+      - "&f"
+      - "  "
+      - "   GVS LAN"
+
+#
+# Bossbar messages
+#
+# Bossbar needs to be enabled on config.yml
+Bossbar:
+  Title: "Murder Mystery"
+  Content:
+    Waiting:
+      - "Venter på flere spillere..."
+    Starting:
+      - "Starter om %arena_time% sekunder"
+    In-Game:
+      - "Rollen din: %arena_player_role%"
+      - "Finn morderen før det er for sent"
+      - "Rollen din: %arena_player_role%"
+    Ending:
+      - "Runden er over. Takk for spillet!"
+    Restarting:
+      - "Arenaen gjøres klar. Du flyttes snart."
+
+#
+# In-Game Messages
+#
+In-Game:
+  #Used in most game messages.
+  Plugin-Prefix: "&8[&4Murder Mystery&8]"
+  Game-Chat-Format: "&f%player% &8| &7%message%"
+  You-Leveled-Up: "%plugin_prefix% Nytt nivå! Du er nå nivå %number%."
+  Commands-Blocked: "%color_chat_issue%%plugin_prefix% Du må forlate spillet før du kan bruke kommandoer. Skriv /%plugin_short_command% leave"
+  Join:
+    Already-Playing: "&7Vent på start. Forlat med /mm leave"
+    No-Permission: "%color_chat_issue%%plugin_prefix% Du har ikke lov til å bli med i denne arenaen (%value%)."
+    Full-Game: "%color_chat_issue%%plugin_prefix% Arenaen er full. Prøv den andre."
+    No-Slots-For-Premium: "%color_chat_issue%%plugin_prefix% Arenaen er full."
+    # Join cancelled via external plugin that uses the API of our plugin.
+    Cancelled-Via-API: "%color_chat_issue%%plugin_prefix% Du kan ikke bli med i dette spillet."
+    As-Party-Member: "%color_chat_issue%%plugin_prefix% Du ble med i %arena_name% fordi gruppelederen ble med."
+    Arena-Not-Configured: "%color_chat_issue%%plugin_prefix% Arenaen er ikke klar. Si fra til en admin."
+    Title: "20,30,20;Murder Mystery;%arena_players_size%/%arena_max_players% spillere"
+  Death:
+    Tag: "&8Død"
+    Screen: "%color_chat_issue%Du døde!"
+  Spectator:
+    Blocked: "%color_chat_issue%%plugin_prefix% Du kan ikke se på denne runden."
+    You-Are-Spectator: "%plugin_prefix% Du ser på. Du kan fly nå."
+    Spectator-Menu-Name: "%color_chat_issue%Spillere i live"
+    Target-Player-Health: "%color_chat_issue%Liv: %number% | Rolle: %arena_player_role%"
+    Spectator-Warning: "%plugin_prefix% Du ser på!"
+    Teleport: "%plugin_prefix% Teleportert til %player%"
+    Menu:
+      Settings:
+        Status:
+          Enabled: "På"
+          Disabled: "Av"
+        Changed-Speed: "Fart satt til %number%"
+        Auto-Teleport: "Automatisk teleport: %value%"
+        Target-Player:
+          Action-Bar: "%number% blokker unna | Mål: %player%"
+        Night-Vision: "Nattsyn: %value%"
+        First-Person-Mode:
+          Action-Bar: "&eSNIK &7for å gå ut | Mål: %player%"
+          Title: "&eSNIK &7for å gå ut"
+        Visibility: "Andre tilskuere: %value%"
+  Messages:
+    Join: "%plugin_prefix% %player% ble med (%arena_players_size%/%arena_max_players%)"
+    Leave: "%plugin_prefix% %player% forlot spillet (%arena_players_size%/%arena_max_players%)"
+    Death: "%plugin_prefix% %player% døde!"
+    Lobby:
+      Start-In: "%plugin_prefix% Spillet starter om %arena_time% sekunder."
+      Waiting-For-Players: "%plugin_prefix% Venter på spillere. Vi trenger minst %arena_min_players% for å starte."
+      Enough-Players-To-Start: "%plugin_prefix% Nå er vi nok spillere. Spillet starter snart!"
+      Reduced-Time: "%plugin_prefix% Tiden er kortet ned til %number% sekunder."
+      Max-Players: "%plugin_prefix% Arenaen er full. Vi starter tidligere!"
+      Game-Started: "%plugin_prefix% Spillet har startet!"
+      Kicked-For-Premium-Slot: "%color_chat_issue%%plugin_prefix% %player% måtte gi plassen sin til en annen spiller."
+      You-Were-Kicked-For-Premium-Slot: "%color_chat_issue%%plugin_prefix% Du måtte gi plassen din til en annen spiller."
+      Not-Enough-Space-For-Party: "%color_chat_issue%%plugin_prefix% Gruppen din er for stor for arenaen %arena_name%."
+    Game-End:
+      Summary:
+        - "&8&m--------------------------------------------------"
+        - "&4&lMurder Mystery"
+        - " "
+        - "%arena_summary%"
+        - "%arena_summary_player%"
+        - "  "
+        - "&7Detektiv: &f%arena_detective_list%"
+        - "&7Morder: &f%arena_murderer_list% &7(%arena_murderer_kills% drap)"
+        - "&7Helt: &f%arena_hero%"
+        - "   "
+        - "&8&m--------------------------------------------------"
+      Placeholders:
+        Win: "&eDu vant!"
+        Lose: "%color_chat_issue%Du tapte."
+        Players: "&cFor få spillere igjen. Runden ble stoppet."
+        Murderer:
+          Stopped: "Morderen er stoppet!"
+          Killed:
+            You: "Morderen drepte deg!"
+            All: "Morderen drepte alle."
+        Innocent:
+          Killed:
+            You: "En spiller skjøt deg med buen!"
+            Wrongly: "Du drepte en uskyldig spiller!"
+        Nobody: "Ingen"
+    Admin:
+      Set-Starting-In-To-0: "%plugin_prefix% En admin startet spillet nå."
+    Arena:
+      Chances:
+        Action-Bar: "&7Sjanse for morder: &f%arena_murderer_chance% &8| &7Sjanse for detektiv: &f%arena_detective_chance%"
+      Cooldown: "&8&l[%value%&8&l] &e%number% sekunder"
+      Locator:
+        Bow: "Buesøker"
+        Innocent: "Spillersøker"
+        Watch-Out: "5,20,5;Pass deg!;Nå finner morderen dere lett"
+      Pass:
+        Name: "Velg rolle"
+        Role:
+          Murderer:
+            Name: "&cBli morder"
+            Lore:
+              - "Koster 1 morderpass"
+              - "Du har %number%"
+          Detective:
+            Name: "&eBli detektiv"
+            Lore:
+              - "Koster 1 detektivpass"
+              - "Du har %number%"
+        Fail: "%plugin_prefix% Du har ikke nok pass for rollen %value%."
+        Success: "%plugin_prefix% Du blir %value% neste runde!"
+        Change: "%plugin_prefix% Du har nå %number% pass for %value%."
+      Playing:
+        Time-Left: "5,20,5;%arena_time% sekunder igjen!;Etter %arena_time% sekunder taper morderen"
+        Role:
+          Change: "5,20,5;Forrige %arena_player_role% &eforlot spillet!;Nå er det din tur"
+          Murderer: "5,20,5;&cDU ER MORDEREN;Drep alle!"
+          Detective: "5,20,5;&eDU ER DETEKTIVEN;Finn og skyt morderen!"
+          Innocent: "5,20,5;&7DU ER USKYLDIG;Hold deg i live så lenge du kan!"
+        Score:
+          Bonus: "+%number% poeng (%value%)"
+          Gold: "Du fant gull!"
+          Action:
+            Kill:
+              Player: "for drap"
+              Murderer: "for å drepe morderen"
+              Innocent: "for å drepe en uskyldig"
+            Pickup:
+              Gold: "for gull"
+            Surviving:
+              Time: "for 30 sekunder i live"
+              End: "for å overleve til slutten"
+            Win: "for seier"
+            Detective: "for %number% uskyldige i live"
+        Sword:
+          Soon: "Morderen får sverdet om %number% s!"
+        Special-Blocks:
+          Cauldron:
+            Potion: "Drikk bryggen du har først!"
+            Hologram: "Mystisk brygg - &e1 gull"
+          Not-Enough-Gold: "Du trenger %number% gull for dette!"
+          Pray:
+            Hologram: "Klikk for å gi en gave;Dra i spaken for å be"
+            Chat: "Du ba en bønn. Kanskje noen hørte den!"
+            Pay: "%color_chat_issue%Du må betale for å be!"
+            Praise:
+              Heard:
+                - ""
+                - "&7Bønnen din ble hørt."
+                - "%feeling%"
+                - "%praise%"
+              Feeling:
+                Blessed: "&eDu føler deg velsignet."
+                Cursed: "&cDu føler deg forbannet."
+              Gifts:
+                Detective-Revelation: "&7Du vet nå at detektiven er &f%detective%"
+                Gold-Rush: "&7Du får nå 3 gull for hvert gull du plukker opp."
+                Single-Compensation: "&7Du fikk 5 gullbarrer!"
+                Bow: "&7Du fikk en bue!"
+              Curses:
+                Slowness: "%color_chat_issue%Beina dine føles tunge."
+                Blindness: "%color_chat_issue%Du ser dårligere nå."
+                Gold: "%color_chat_issue%Du kan ikke plukke opp gull lenger!"
+                Death: "%color_chat_issue%Du kjenner døden nærme seg. Om ett minutt er du død!"
+        Bow:
+          Dropped: "5,20,5;Buen ligger på bakken!;Finn buen og stopp morderen"
+          Pickup: "Noen plukket opp buen!"
+          Shot:
+            Gold: "&e+1 pil!"
+            Title: "5,20,5;;Du samlet 10 gull og fikk en pil!"
+
+
+
+
+
+
+
+#
+# Sign messages
+#
+Signs:
+  Please-Type-Arena-Name: "%color_chat_issue%%plugin_prefix% Skriv navnet på arenaen på linje to."
+  Arena-Doesnt-Exists: "%color_chat_issue%%plugin_prefix% Arenaen finnes ikke."
+  Created: "%plugin_prefix% Skiltet er laget."
+  Removed: "%plugin_prefix% Skiltet er fjernet."
+  Lines:
+    - "%plugin_prefix%"
+    - "%arena_state_placeholder%"
+    - "%arena_name%"
+    - "[%arena_players_size%/%arena_max_players%]"
+
+
+#
+# Arena Selector messages
+#
+Arena-Selector:
+  Inventory-Title: "Murder Mystery ▸ Velg arena"
+  Item:
+    Name: "%arena_name%"
+    Lore:
+      - "Murder Mystery - %arena_name%"
+      - " "
+      - "  "
+      - "  Spillere: %arena_players_size%/%arena_max_players%"
+      - "  Status: %arena_state_placeholder%"
+      - "   "
+      - "    "
+      - "&eKlikk for å bli med"
+
+#
+# Validator messages
+#
+Validator:
+  Invalid-Arena-Configuration: "Arena %arena_name% has invalid configuration! Missing node: %value%"
+  Instance-Started: "Arena %arena_name% instance successfully started!"
+  No-Instances-Created: "There are no arena instances created in configuration!"
+
+
+#
+# Placeholder messages inside plugin
+#
+Placeholders:
+  Game-States:
+    Waiting: "&lVenter på spillere..."
+    Starting: "&6&lStarter"
+    Full-Game: "&c&lFULL"
+    In-Game: "&lI gang"
+    Ending: "&lAvslutter"
+    Restarting: "&7&lGjøres klar"
+  Motd:
+    Waiting: "&lDu kan bli med"
+    Starting: "&6&lStarter"
+    Full-Game: "&c&lFULL"
+    In-Game: "&lI gang"
+    Ending: "&lAvslutter"
+    Restarting: "&7&lGjøres klar"
+
+
+#
+# Leaderboard messages
+#
+# Hologram function need to be enabled on config.yml
+Leaderboard:
+  Type:
+    Hologram:
+      Header: "&6&lTopp %number% i %value%"
+      Format: "&7%number%. &f%player% &7(%value%)"
+      Empty-Format: "&7%number%. &8Ingen ennå"
+    Chat:
+      Header: "&8+-------+ &6&lDIN STATISTIKK &8+-------+"
+      Header-Other: "&8+---------+ &eSTATISTIKK FOR &f%player% &8+---------+"
+      Footer: "&8+-----------------------------+"
+      Format: "%value% ▸ &e%number%"
+      Top:
+        Type-Name: "%color_chat_issue%Skriv navnet på statistikken du vil se."
+        Header: "&8&m+----------------+ &8[&6 Topp 10 &8&m] +----------------+"
+        Format: "&7#%number% &f%player% &8- &e%value% %user_statistic%"
+  Statistics:
+    Wins: "Seire ▸ %number%"
+    Loses: "Tap ▸ %number%"
+    Games-Played: "Spill ▸ %number%"
+    Level: "Nivå ▸ %number%"
+    Exp: "Erfaring ▸ %number%"
+    Next-Level-Exp: "Erfaring til neste nivå ▸ %number%"
+    Kills: "Drap ▸ %number%"
+    Deaths: "Dødsfall ▸ %number%"
+    Highest-Score: "Beste poengsum ▸ %number%"
+    Murderer-Pass: "Morderpass ▸ %number%"
+    Detective-Pass: "Detektivpass ▸ %number%"
+    Murderer-Contribution: "Morderbidrag ▸ %number%"
+    Detective-Contribution: "Detektivbidrag ▸ %number%"
+  Invalid-Name: "%color_chat_issue%Ugyldig statistikk. Skriv: %value%"
+  Unknown-Player: "%color_chat_issue%Ukjent spiller"
+
+
+# Don't edit it. But who's stopping you? It's your server!
+# Really, don't edit ;p
+# You edited it, huh? Next time hurt yourself!
+Do-Not-Edit:
+  File-Version: 1
+  Core-Version: 2

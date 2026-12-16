@@ -1,0 +1,18 @@
+args:
+  name:
+  - sw_solo
+  triggerblock:
+  - LIGHT
+  command:
+  - queue leave
+  - sw join solo
+maxLoc:
+  posX: 21
+  posY: 94
+  posZ: -5
+  worldName: lobby
+minLoc:
+  posX: 19
+  posY: 92
+  posZ: -7
+  worldName: lobby

@@ -1,0 +1,60 @@
+inventory:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:wooden_sword
+  count: 1
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:red_wool
+  count: 64
+  components:
+    minecraft:damage: '0'
+  schema_version: 1
+armor:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:leather_helmet
+  count: 1
+  schema_version: 1
+requirePermission: true
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:white_wool
+  count: 1
+  schema_version: 1
+lockedIcon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:barrier
+  count: 1
+  schema_version: 1
+position: 4
+page: 1
+name: Byggmester
+enabled: true
+lores:
+  unlocked:
+  - '&7Start med enkle byggeblokker'
+  - '&7og bygg deg mot midten'
+  - '&7eller lag lure feller'
+  locked: '&cDette kitet er låst.'
+gameSettings:
+  noRegen: false
+  noPvp: false
+  soupPvp: false
+  noFallDamage: false
+filename: Builder

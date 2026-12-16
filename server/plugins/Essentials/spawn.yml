@@ -1,0 +1,9 @@
+spawns:
+  default:
+    world: 19b2132c-925e-4ca7-910c-fc0aa71a8e0d
+    world-name: lobby
+    x: 0.5
+    y: 101.0
+    z: 0.5
+    yaw: 180.0
+    pitch: 0.0

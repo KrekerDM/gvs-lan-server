@@ -1,0 +1,236 @@
+name: bw_solo2
+pauseCountdown: 30
+gameTime: 1800
+world: bedwars
+pos1: 407.0;31.0;-95.0;0.0;0.0
+pos2: 617.0;125.0;95.0;0.0;0.0
+specSpawn: 512.5;118.0;0.5;0.0;60.0
+lobbySpawn: 511.5;233.5;-1.5;180.0;0.0
+lobbySpawnWorld: bedwars
+minPlayers: 3
+postGameWaiting: 5
+teams:
+  Gul:
+    isNewColor: true
+    color: YELLOW
+    maxPlayers: 1
+    bed: 441.0;78.0;1.0;0.0;0.0
+    spawn: 432.5;78.0;-7.5;-90.0;0.0
+  Cyan:
+    isNewColor: true
+    color: CYAN
+    maxPlayers: 1
+    bed: 548.0;78.0;-61.0;0.0;0.0
+    spawn: 557.5;78.0;-69.5;0.0;0.0
+  Blå:
+    isNewColor: true
+    color: BLUE
+    maxPlayers: 1
+    bed: 550.0;78.0;60.0;0.0;0.0
+    spawn: 541.5;78.0;69.5;-180.0;0.0
+  Rød:
+    isNewColor: true
+    color: RED
+    maxPlayers: 1
+    bed: 583.0;78.0;-1.0;0.0;0.0
+    spawn: 592.5;78.0;8.5;90.0;0.0
+  Hvit:
+    isNewColor: true
+    color: WHITE
+    maxPlayers: 1
+    bed: 473.0;78.0;-61.0;0.0;0.0
+    spawn: 482.5;78.0;-69.5;0.0;0.0
+  Limegrønn:
+    isNewColor: true
+    color: LIME
+    maxPlayers: 1
+    bed: 475.0;78.0;60.0;0.0;0.0
+    spawn: 466.5;78.0;69.5;-180.0;0.0
+spawners:
+- location: 438.5;78.0;-7.5;0.0;0.0
+  type: bronze
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Gul
+  maxSpawnedResources: 64
+- location: 438.5;78.0;-7.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Gul
+  maxSpawnedResources: 16
+- location: 557.5;78.0;-63.5;0.0;0.0
+  type: bronze
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Cyan
+  maxSpawnedResources: 64
+- location: 557.5;78.0;-63.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Cyan
+  maxSpawnedResources: 16
+- location: 541.5;78.0;63.5;0.0;0.0
+  type: bronze
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Blå
+  maxSpawnedResources: 64
+- location: 541.5;78.0;63.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Blå
+  maxSpawnedResources: 16
+- location: 586.5;78.0;8.5;0.0;0.0
+  type: bronze
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Rød
+  maxSpawnedResources: 64
+- location: 586.5;78.0;8.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Rød
+  maxSpawnedResources: 16
+- location: 482.5;78.0;-63.5;0.0;0.0
+  type: bronze
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Hvit
+  maxSpawnedResources: 64
+- location: 482.5;78.0;-63.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Hvit
+  maxSpawnedResources: 16
+- location: 466.5;78.0;63.5;0.0;0.0
+  type: bronze
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Limegrønn
+  maxSpawnedResources: 64
+- location: 466.5;78.0;63.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: Limegrønn
+  maxSpawnedResources: 16
+- location: 497.5;78.0;-10.5;0.0;0.0
+  type: gold
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: null
+  maxSpawnedResources: 8
+- location: 503.5;87.0;5.5;0.0;0.0
+  type: gold
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: null
+  maxSpawnedResources: 8
+- location: 510.5;87.0;-9.5;0.0;0.0
+  type: gold
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: null
+  maxSpawnedResources: 8
+- location: 524.5;81.0;11.5;0.0;0.0
+  type: gold
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: null
+  maxSpawnedResources: 8
+- location: 472.5;85.0;-22.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: null
+  maxSpawnedResources: 8
+- location: 473.5;85.0;23.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: null
+  maxSpawnedResources: 8
+- location: 511.5;85.0;-44.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: null
+  maxSpawnedResources: 8
+- location: 513.5;85.0;45.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: null
+  maxSpawnedResources: 8
+- location: 550.5;85.0;-23.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: null
+  maxSpawnedResources: 8
+- location: 551.5;85.0;22.5;0.0;0.0
+  type: iron
+  customName: null
+  startLevel: 1.0
+  hologramEnabled: true
+  team: null
+  maxSpawnedResources: 8
+stores:
+- loc: 435.0;78.0;-2.5;-180.0;0.0
+  parent: 'true'
+  type: VILLAGER
+  isBaby: 'false'
+  team: Gul
+- loc: 552.5;78.0;-67.0;-90.0;0.0
+  parent: 'true'
+  type: VILLAGER
+  isBaby: 'false'
+  team: Cyan
+- loc: 546.5;78.0;67.0;90.0;0.0
+  parent: 'true'
+  type: VILLAGER
+  isBaby: 'false'
+  team: Blå
+- loc: 590.0;78.0;3.5;0.0;0.0
+  parent: 'true'
+  type: VILLAGER
+  isBaby: 'false'
+  team: Rød
+- loc: 477.5;78.0;-67.0;-90.0;0.0
+  parent: 'true'
+  type: VILLAGER
+  isBaby: 'false'
+  team: Hvit
+- loc: 471.5;78.0;67.0;90.0;0.0
+  parent: 'true'
+  type: VILLAGER
+  isBaby: 'false'
+  team: Limegrønn
+arenaTime: WORLD
+arenaWeather: default

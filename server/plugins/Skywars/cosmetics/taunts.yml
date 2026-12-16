@@ -1,0 +1,151 @@
+taunts:
+  playwithfire:
+    name: '&eLek med ilden'
+    icon: FLINT_AND_STEEL
+    level: 5
+    cost: 100
+    addGlow: true
+    lore:
+    - '&7Spiller av lyden av ild'
+    - '&7og omgir deg med ild'
+    - '&7og lavapartikler'
+    message: '&eLeker du med ilden, brenner du deg!'
+    sound: BLOCK_FIRE_AMBIENT
+    useCustomSound: false
+    volume: 10
+    pitch: 1
+    particleSpeed: 0
+    particleDensity: 8
+    particles:
+    - FLAME
+    - LAVA
+    - SMOKE_NORMAL
+    position: 2
+    page: 1
+  chicken:
+    name: '&eHvem er feig?'
+    icon: EGG
+    level: 10
+    cost: 100
+    addGlow: true
+    lore:
+    - '&7Spiller av lyden av en kylling'
+    - '&7og omgir deg med snøballer'
+    - '&7og sinte bygdinger'
+    message: '&eNoen her er feig!'
+    sound: ENTITY_CHICKEN_DEATH
+    useCustomSound: false
+    volume: 10
+    pitch: 1
+    particleSpeed: 0.5
+    particleDensity: 35
+    particles:
+    - SNOWBALL
+    - VILLAGER_ANGRY
+    position: 4
+    page: 1
+  pig:
+    name: '&eNøff nøff'
+    icon: PORKCHOP
+    level: 15
+    cost: 100
+    addGlow: true
+    lore:
+    - '&7Spiller av lyden av en gris'
+    - '&7og omgir deg med ild'
+    - '&7og lavapartikler'
+    message: '&eNøff nøff nøff!'
+    sound: ENTITY_PIG_DEATH
+    useCustomSound: false
+    volume: 10
+    pitch: 1
+    particleSpeed: 0.5
+    particleDensity: 35
+    particles:
+    - SNOWBALL
+    - VILLAGER_ANGRY
+    position: 6
+    page: 1
+  dragon:
+    name: '&eFrykt meg!'
+    icon: DRAGON_EGG
+    level: 20
+    cost: 100
+    addGlow: true
+    lore:
+    - '&7Spiller av et drageskrik'
+    - '&7og omgir deg med ild og lava'
+    message: '&eJeg kjenner lukten av frykt!'
+    sound: ENTITY_ENDER_DRAGON_GROWL
+    useCustomSound: false
+    volume: 10
+    pitch: 1
+    particleSpeed: 0.5
+    particleDensity: 35
+    particles:
+    - DRAGON_BREATH
+    - SMOKE_NORMAL
+    position: 8
+    page: 1
+  seekdestroy:
+    name: '&eFinn og knus'
+    icon: GOLDEN_AXE
+    level: 30
+    cost: 100
+    addGlow: true
+    lore:
+    - '&cKrever en egen ressurspakke!'
+    - '&7Spiller av en egen lyd'
+    - '&7og omgir deg med portal-'
+    - '&7og redstonepartikler'
+    message: '&eVi finner deg og knuser deg!'
+    sound: SEEK_DESTROY
+    useCustomSound: true
+    volume: 10
+    pitch: 1
+    particleSpeed: 0.2
+    particleDensity: 60
+    particles:
+    - PORTAL
+    - REDSTONE
+    position: 9
+    page: 1
+  comeoutplay:
+    name: '&eKom ut og lek'
+    icon: RABBIT_FOOT
+    level: 35
+    cost: 100
+    addGlow: true
+    lore:
+    - '&cKrever en egen ressurspakke!'
+    - '&7Spiller av en egen lyd'
+    - '&7og omgir deg med heksepartikler'
+    message: '&eKom ut og lek med meg!'
+    sound: COME_OUT_AND_PLAY
+    useCustomSound: true
+    volume: 10
+    pitch: 1
+    particleSpeed: 0.5
+    particleDensity: 30
+    particles:
+    - SPELL_WITCH
+    - VILLAGER_HAPPY
+    position: 11
+    page: 1
+  none:
+    name: '&eIngen erting'
+    icon: NETHER_STAR
+    level: 0
+    cost: 0
+    addGlow: false
+    lore:
+    - ''
+    message: ''
+    useCustomSound: true
+    volume: 10
+    pitch: 1
+    particleSpeed: 0.5
+    particleDensity: 30
+    position: 0
+    page: 1
+menuSize: 45

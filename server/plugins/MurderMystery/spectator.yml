@@ -1,0 +1,97 @@
+# Make sure to read the wiki for further reference!
+# section keys with DEFAULT_SPEED, SPEED1, SPEED2, SPEED3, SPEED4, AUTO_TELEPORT, NIGHT_VISION, FIRST_PERSON_MODE, SPECTATORS_VISIBILITY have a defined function
+
+Settings-Menu:
+  Inventory-name: "&8Innstillinger for tilskuere"
+  Content:
+    'DEFAULT_SPEED':
+      material: LEATHER_BOOTS
+      # slot at the inventory, 0 is first slot
+      slot: 11
+      name: "Vanlig fart"
+      description:
+        - "Vanlig fart i Minecraft"
+      permission: ""
+      execute:
+        # You could also add a potion effect by console command
+        - ""
+    'SPEED1':
+      material: CHAINMAIL_BOOTS
+      slot: 12
+      name: "Fart I"
+      description:
+        - "Gir deg fart nivå 1"
+      permission: ""
+      execute:
+        - ""
+    'SPEED2':
+      material: IRON_BOOTS
+      slot: 13
+      name: "Fart II"
+      description:
+        - "Gir deg fart nivå 2"
+      permission: ""
+      execute:
+        - ""
+    'SPEED3':
+      material: GOLDEN_BOOTS
+      slot: 14
+      name: "Fart III"
+      description:
+        - "Gir deg fart nivå 3"
+      permission: ""
+      execute:
+        - ""
+    'SPEED4':
+      material: DIAMOND_BOOTS
+      slot: 15
+      name: "Fart IV"
+      description:
+        - "Gir deg fart nivå 4"
+      permission: ""
+      execute:
+        - ""
+    'AUTO_TELEPORT':
+      material: COMPASS
+      slot: 20
+      name: "Teleporter automatisk"
+      description:
+        - "Tar deg rett til spilleren du sikter på"
+      permission: ""
+      execute:
+        - ""
+    'NIGHT_VISION':
+      material: ENDER_PEARL
+      slot: 21
+      name: "Nattsyn"
+      description:
+        - "Med nattsyn ser du bedre i mørket"
+      permission: ""
+      execute:
+        - ""
+    'FIRST_PERSON_MODE':
+      material: CLOCK
+      slot: 23
+      name: "Førstepersonsvisning"
+      description:
+        - "Du ser runden slik spilleren ser den"
+      permission: ""
+      execute:
+        - ""
+    'SPECTATORS_VISIBILITY':
+      material: REDSTONE
+      slot: 24
+      name: "Vis andre tilskuere"
+      description:
+        - "Skru av hvis de andre er i veien"
+      permission: ""
+      execute:
+        - ""
+
+
+# Don't edit it. But who's stopping you? It's your server!
+# Really, don't edit ;p
+# You edited it, huh? Next time hurt yourself!
+Do-Not-Edit:
+  File-Version: 1
+  Core-Version: 1

@@ -1,0 +1,73 @@
+inventory:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:stone_pickaxe
+  count: 1
+  components:
+    minecraft:enchantments: '{"minecraft:efficiency":1,"minecraft:unbreaking":3}'
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:cooked_beef
+  count: 2
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:tnt
+  count: 1
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:redstone_torch
+  count: 1
+  schema_version: 1
+armor:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  schema_version: 1
+  id: minecraft:air
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:iron_helmet
+  count: 1
+  components:
+    minecraft:enchantments: '{"minecraft:blast_protection":2}'
+  schema_version: 1
+requirePermission: true
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:stone_pickaxe
+  count: 1
+  schema_version: 1
+lockedIcon:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4790
+  id: minecraft:barrier
+  count: 1
+  schema_version: 1
+position: 11
+page: 1
+name: Gruvearbeider
+enabled: true
+lores:
+  unlocked:
+  - '&7Den fortryllede hakken din'
+  - '&7graver raskere enn alle andre'
+  - '&7så du får godt utstyr'
+  - '&7og kan lage feller'
+  locked: '&cDette kitet er låst.'
+gameSettings:
+  noRegen: false
+  noPvp: false
+  soupPvp: false
+  noFallDamage: false
+filename: Miner

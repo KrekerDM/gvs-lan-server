@@ -1,0 +1,19 @@
+args:
+  name:
+  - murder
+  triggerblock:
+  - LIGHT
+  command:
+  - queue leave
+  - mm join mm_offices
+  - mm join mm_santafactory
+maxLoc:
+  posX: 1
+  posY: 94
+  posZ: 21
+  worldName: lobby
+minLoc:
+  posX: -1
+  posY: 92
+  posZ: 19
+  worldName: lobby

@@ -1,0 +1,62 @@
+{
+   "Ready": true,
+   "Checkpoint": {
+      "0": {
+         "CheckpointX": 16,
+         "CheckpointY": 100,
+         "CheckpointZ": -35,
+         "Location": {
+            "world": "lobby",
+            "x": 16.5,
+            "y": 101.5,
+            "z": -34.5,
+            "pitch": 0,
+            "yaw": -180
+         }
+      },
+      "1": {
+         "CheckpointX": 19,
+         "CheckpointY": 103,
+         "CheckpointZ": -57,
+         "Location": {
+            "world": "lobby",
+            "x": 19.5,
+            "y": 104.5,
+            "z": -56.5,
+            "pitch": 0,
+            "yaw": -180
+         }
+      },
+      "2": {
+         "CheckpointX": 19,
+         "CheckpointY": 106,
+         "CheckpointZ": -70,
+         "Location": {
+            "world": "lobby",
+            "x": 19.5,
+            "y": 107.5,
+            "z": -69.5,
+            "pitch": 0,
+            "yaw": -180
+         }
+      },
+      "3": {
+         "CheckpointX": 22,
+         "CheckpointY": 110,
+         "CheckpointZ": -85,
+         "Location": {
+            "world": "lobby",
+            "x": 22.5,
+            "y": 111.5,
+            "z": -84.5,
+            "pitch": 0,
+            "yaw": -180
+         }
+      }
+   },
+   "Views": 0,
+   "Checkpoints": 3,
+   "Completed": 0,
+   "Creator": "GVS",
+   "Name": "gvs"
+}

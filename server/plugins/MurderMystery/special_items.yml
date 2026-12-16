@@ -1,0 +1,140 @@
+# Custom special items.
+# You can also add your own special items!
+#
+# Stage: SERVER_JOIN, WAITING_FOR_PLAYERS, ENOUGH_PLAYERS_TO_START, LOBBY, IN_GAME, SPECTATOR, ENDING
+#
+# Please don't modify 'Kit-Menu', 'Leave-Lobby', 'Leave-Spectator', 'Player-List' and 'Spectator-Options', 'Forcestart'
+# nodes as they are hardcoded in code!
+#
+# Also see the wiki for further reference!
+
+Role-Pass:
+  permission: ""
+  execute:
+    - "p:mm roleselector"
+  displayname: "&6&lRollepass &7(høyreklikk)"
+  lore:
+    - "&7Gir deg den rollen du vil ha i én runde"
+  material: CHEST
+  slot: 4
+  stage: lobby
+  force: true
+  move: false
+
+# Uses bungee.yml configuration - if enabled it tries to connect to your hub
+Lobby-Leave:
+  permission: ""
+  execute:
+    - ""
+  displayname: "&6&lTilbake til lobbyen &7(høyreklikk)"
+  lore:
+    - "&7Høyreklikk for å gå tilbake til lobbyen"
+  material: BED
+  slot: 8
+  stage: LOBBY
+  force: true
+  move: false
+
+# Uses bungee.yml configuration - if enabled it tries to connect to your hub
+Spectator-Leave:
+  permission: ""
+  execute:
+    - ""
+  displayname: "&6&lForlat runden &7(høyreklikk)"
+  lore:
+    - "&7Høyreklikk for å gå tilbake til lobbyen"
+  material: BED
+  slot: 8
+  stage: SPECTATOR
+  force: true
+  move: false
+
+Player-List:
+  permission: ""
+  execute:
+    - ""
+  displayname: "&6&lSpillere i live &7(høyreklikk)"
+  lore:
+    - "&7Høyreklikk for å se hvem som lever"
+  material: PLAYER_HEAD
+  slot: 0
+  stage: SPECTATOR
+  force: true
+  move: false
+
+Spectator-Settings:
+  permission: ""
+  execute:
+    - ""
+  displayname: "&6&lInnstillinger &7(høyreklikk)"
+  lore:
+    - "&7Høyreklikk for å endre hvordan du ser på"
+  material: COMPASS
+  slot: 4
+  stage: SPECTATOR
+  force: true
+  move: false
+
+Forcestart:
+  permission: "plugily.projects.forcestart"
+  execute:
+    - ""
+  displayname: "&6&lStart runden &7(høyreklikk)"
+  lore:
+    - "&7Starter runden med en gang"
+    - "&7Bare for admin"
+  material: EMERALD
+  slot: 2
+  stage: ENOUGH_PLAYERS_TO_START
+  force: true
+  move: false
+
+Arena-Selector:
+  disabled: true # disabled by default
+  permission: ""
+  execute:
+    - "p:mm arenas"
+  displayname: "&6&lVelg arena &7(høyreklikk)"
+  lore:
+    - "&7Høyreklikk for å se alle arenaene"
+  material: CHEST
+  slot: 4
+  stage: SERVER_JOIN
+  force: false
+  move: false
+
+Stats:
+  disabled: true # disabled by default
+  permission: ""
+  execute:
+    - "p:mm stats"
+  displayname: "&6&lStatistikk &7(høyreklikk)"
+  lore:
+    - "&7Høyreklikk for å se statistikken din"
+  material: PLAYER_HEAD
+  slot: 0
+  stage: SERVER_JOIN
+  force: false
+  move: false
+
+# Uses bungee.yml configuration - if enabled it tries to connect to your hub
+Back-To-Hub:
+  disabled: true # disabled by default
+  permission: ""
+  execute:
+    - "p:hub"
+  displayname: "&6&lTilbake til lobbyen &7(høyreklikk)"
+  lore:
+    - "&7Høyreklikk for å gå tilbake til lobbyen"
+  material: Bed
+  slot: 8
+  stage: SERVER_JOIN
+  force: false
+  move: false
+
+# Don't edit it. But who's stopping you? It's your server!
+# Really, don't edit ;p
+# You edited it, huh? Next time hurt yourself!
+Do-Not-Edit:
+  File-Version: 1
+  Core-Version: 1

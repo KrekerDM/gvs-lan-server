@@ -1,0 +1,85 @@
+title: '&8Dueller: velg kit'
+rows: 5
+
+item-slots:
+  - "10-17"
+  - "28-32"
+
+decorations:
+  border:
+    slots:
+      - "0-8"
+      - "18-26"
+      - "33-35"
+      - "36-44"
+    item:
+      material: STAINED_GLASS_PANE
+      data: 15
+      name: '&r'
+      lore: []
+      glowing: false
+      custom-model-data: 0
+  normal:
+    slots:
+      - 9
+    item:
+      material: NETHERITE_SWORD
+      data: 0
+      name: '&6&lVanlig kamp (1.9+)'
+      lore: []
+      glowing: false
+      custom-model-data: 0
+  old:
+    slots:
+      - 27
+    item:
+      material: WOODEN_SWORD
+      data: 0
+      name: '&6&lGammel kamp (1.8)'
+      lore: []
+      glowing: false
+      custom-model-data: 0
+
+buttons:
+  previous-page:
+    slot: 36
+    item:
+      material: ARROW
+      data: 0
+      name: '&6&lTilbake'
+      lore:
+        - '&7Forrige side'
+      glowing: false
+      custom-model-data: 0
+  next-page:
+    slot: 44
+    item:
+      material: ARROW
+      data: 0
+      name: '&6&lNeste'
+      lore:
+        - '&7Neste side'
+      glowing: false
+      custom-model-data: 0
+  empty:
+    slot: 22
+    item:
+      material: STICK
+      data: 0
+      name: '&6&lIngen kit'
+      lore:
+        - '&7Ingen kit ennå'
+      glowing: false
+      custom-model-data: 0
+  queue:
+    item:
+      material: DIAMOND_SWORD
+      data: 0
+      name: '&6&l%name%'
+      lore:
+        - '&7Venter: &e%in_queue%'
+        - '&7Spiller: &e%in_match%'
+        - ' '
+        - '&aKlikk for å bli med'
+      glowing: false
+      custom-model-data: 0
